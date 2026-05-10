@@ -23,26 +23,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
   scrollElements.forEach(el => observer.observe(el));
 
-  // Mobile Menu Toggle logic (simple implementation)
+  // Mobile Menu Toggle
   const hamburger = document.querySelector('.hamburger');
-  const navLinks = document.querySelector('.nav-links');
+  const navbar = document.querySelector('.navbar');
 
-  if(hamburger) {
+  if(hamburger && navbar) {
     hamburger.addEventListener('click', () => {
-      // Basic toggle for mobile nav
-      if (navLinks.style.display === 'flex') {
-        navLinks.style.display = 'none';
-      } else {
-        navLinks.style.display = 'flex';
-        navLinks.style.flexDirection = 'column';
-        navLinks.style.position = 'absolute';
-        navLinks.style.top = '100%';
-        navLinks.style.left = '0';
-        navLinks.style.right = '0';
-        navLinks.style.background = 'rgba(253, 251, 247, 0.95)';
-        navLinks.style.padding = '2rem';
-        navLinks.style.borderBottom = '1px solid rgba(232, 180, 184, 0.2)';
-      }
+      navbar.classList.toggle('active');
+    });
+
+    // Close menu when clicking a link
+    const links = document.querySelectorAll('.nav-links a');
+    links.forEach(link => {
+      link.addEventListener('click', () => {
+        navbar.classList.remove('active');
+      });
     });
   }
 });
