@@ -908,6 +908,22 @@ footer {
     padding: 4rem 0;
   }
 
+  .hero-container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-content {
+    padding-right: 0;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
   /* Mobile Navbar */
   .hamburger {
     display: flex;
@@ -978,6 +994,35 @@ footer {
     height: auto;
     aspect-ratio: auto;
     padding: 3rem 2rem;
+  }
+
+  /* Horizontal Scroll Gallery */
+  .gallery-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 1.5rem;
+    padding: 1rem 1.5rem 2rem;
+    margin-left: -1.5rem;
+    margin-right: -1.5rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .gallery-grid::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+  }
+
+  .gallery-item {
+    flex: 0 0 85%;
+    scroll-snap-align: start;
+    aspect-ratio: 4/5;
+  }
+
+  .gallery-overlay {
+    opacity: 1;
+    transform: translateY(0);
+    background: linear-gradient(to top, rgba(93, 64, 55, 0.9), transparent);
   }
 
   .footer-content {
