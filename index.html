@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dolle Atelier | Handmade Dolls</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar hidden-onload">
+    <div class="logo">
+      <a href="#" class="logo-text">Dolle Atelier</a>
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#order">How to Order</a>
+      <a href="https://www.instagram.com/dolle.atelier.kochi" target="_blank" class="nav-cta">Instagram</a>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-container container">
+      <div class="hero-visual hidden-onload delay-1">
+        <div class="hero-image-frame">
+          <img src="/images/logo.jpeg" alt="Dolle Atelier Creation" class="hero-img">
+        </div>
+      </div>
+      <div class="hero-content hidden-onload delay-2">
+
+        <h1 class="hero-title">Handcrafted<br><em>Clay Dolls</em></h1>
+        <p class="hero-subtitle">Meticulously personalized keepsakes to celebrate your most cherished moments.</p>
+        <div class="hero-actions">
+          <a href="https://www.instagram.com/dolle.atelier.kochi" target="_blank" class="btn btn-primary">Custom
+            Order</a>
+          <a href="#gallery" class="btn-link">View Gallery</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="split-layout">
+    <!-- Vertical text decoration -->
+    <div class="vertical-text scroll-reveal fade-up">the atelier</div>
+
+    <div class="container split-grid">
+      <!-- Left side: Stats -->
+      <div class="split-left scroll-reveal fade-right delay-1">
+        <div class="stat-list">
+          <div class="stat-row">
+            <span class="stat-label">Clients:</span>
+            <span class="stat-value">50+ Happy Clients</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Craft:</span>
+            <span class="stat-value">100% Handmade</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Delivery:</span>
+            <span class="stat-value">PAN India Shipping</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Location:</span>
+            <span class="stat-value">Kochi, Kerala</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center: Overlapping Image -->
+      <div class="split-center scroll-reveal zoom-in">
+        <div class="split-image-wrapper">
+          <img src="/images/about_image.png" alt="About Dollé Atelier">
+        </div>
+      </div>
+
+      <!-- Right side: Content -->
+      <div class="split-right scroll-reveal fade-left delay-2">
+        <h2>Handcrafted<br>with <em>Passion</em></h2>
+        <div class="split-desc">
+          <p>Dollé Atelier is a handmade doll studio specializing in creating unique custom dolls, including handcrafted
+            clay, textile, and elegant First Holy Communion angel dolls.</p>
+          <p>Each creation is a labor of love, meticulously personalized to capture the essence of your special moments.
+            Designed to bring joy and lasting memories.</p>
+        </div>
+        <a href="https://www.instagram.com/dolle.atelier.kochi" target="_blank" class="btn-outline-light"
+          style="margin-top: 1.5rem;">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery section bg-soft">
+    <div class="container text-center scroll-reveal fade-up">
+
+      <h2>Featured <em>Dolls</em></h2>
+      <p class="section-desc">Explore our latest handcrafted pieces, designed specifically for our wonderful clients.
+      </p>
+    </div>
+
+    <div class="gallery-grid container">
+      <div class="gallery-item scroll-reveal zoom-in delay-1">
+        <img src="/images/flower.png" alt="Little Girl Doll">
+        <div class="gallery-overlay">
+          <span>Girl Holding Roses</span>
+        </div>
+      </div>
+      <div class="gallery-item scroll-reveal zoom-in delay-2">
+        <img src="/images/holy.png" alt="First Holy Communion Angel">
+        <div class="gallery-overlay">
+          <span>First Holy Communion Angel</span>
+        </div>
+      </div>
+      <div class="gallery-item scroll-reveal zoom-in delay-3">
+        <img src="/images/radhe.png" alt="Custom Order">
+        <div class="gallery-overlay">
+          <span>Personalized Radha doll </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Process -->
+  <section id="order" class="process section">
+    <div class="container text-center scroll-reveal fade-up">
+      <h2>How to <em>Order</em></h2>
+      <p class="section-desc">Getting your custom doll is as simple as sending us a message.</p>
+    </div>
+
+    <div class="circular-flow-container container">
+      <div class="flow-path"></div>
+
+      <div class="flow-step scroll-reveal zoom-in delay-1">
+        <div class="step-icon">1</div>
+        <h3>Reach Out</h3>
+        <p>Send us a DM with your requirements.</p>
+      </div>
+
+      <div class="flow-step scroll-reveal zoom-in delay-2">
+        <div class="step-icon">2</div>
+        <h3>Handcrafting</h3>
+        <p>We sculpt and detail your custom doll by hand.</p>
+      </div>
+
+      <div class="flow-step scroll-reveal zoom-in delay-3">
+        <div class="step-icon">3</div>
+        <h3>Delivery</h3>
+        <p>Securely packaged and shipped to your doorstep.</p>
+      </div>
+    </div>
+
+    <div class="text-center scroll-reveal fade-up delay-4" style="margin-top: 4rem;">
+      <a href="https://www.instagram.com/dolle.atelier.kochi" target="_blank" class="btn btn-primary lg">Order Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-brand scroll-reveal fade-right">
+        <h2>Dolle Atelier</h2>
+        <p>Bespoke handcrafted clay and textile dolls, meticulously made with passion in Kochi, Kerala.</p>
+      </div>
+
+      <div class="footer-links scroll-reveal fade-up delay-1">
+        <h4>Quick Links</h4>
+        <a href="#about">About Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#order">How to Order</a>
+      </div>
+
+      <div class="footer-social scroll-reveal fade-left delay-2">
+        <h4>Connect</h4>
+        <a href="https://www.instagram.com/dolle.atelier.kochi" target="_blank" class="social-link">
+          <svg class="instagram-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm3.98-10.834a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+          </svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Dolle Atelier. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JS -->
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
